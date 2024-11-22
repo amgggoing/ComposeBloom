@@ -1,4 +1,4 @@
-# Aquarium
+# ComposeBloom
 
 This subclass of NSView can be used to get an iOS 7 like blurred background to mimic a frosted glass effect — on OS X! Check out the corresponding article on (Cocoanetics)[].
 
